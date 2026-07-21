@@ -7,6 +7,13 @@ const skills = [
   "JavaScript",
   " Core Java",
   "SpringBoot",
+  "Spring MVC",
+  "Hibernate",
+  "JPA",
+  "Microservices",
+  "Angular",
+  "JWT",
+  "Spring Security",
   "MYSQL",
   "Git",
   "GitHub",
@@ -62,17 +69,17 @@ export const Hero = () => {
                 </span>
               </h1>
               <p className="text=lg text-muted-foreground max-w-lg animate-fade-in animation-delay-800">
-                Hi, i'm Ramesh Paswan - a computer engineer specializing in Java
+                Hi, i'm Ramesh Paswan - a Computer Engineer specializing in Java
                 and React.
               </p>
             </div>
             {/* Call to Action */}
             <div className="flex flex-wrap gap-4 animate-fade-in animation-delay-300">
-              <Button size="lg">
-                Contact Me <ArrowRight className="w-5 h-5" />
+              <Button size="lg"onClick={() => window.location.href = "#contact"}>
+                Contact Me <ArrowRight className="w-5 h-5"  />
               </Button>
 
-              <button className="relative bg-transparent border border-border text-foreground hover:border-primary/50 transition-all duration-1000 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed group px-8 py-4 text-lg font-medium rounded-full overflow-visible animated-border">
+              <button onClick={()=>window.open("/resume/Ramesh_resume11.pdf", "_blank")}  className="relative bg-transparent border border-border text-foreground hover:border-primary/50 transition-all duration-1000 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed group px-8 py-4 text-lg font-medium rounded-full overflow-visible animated-border">
                 {/* animated button */}
                 <svg
                   className="absolute left-0 top-0 w-full h-full pointer-events-none"
@@ -95,6 +102,7 @@ export const Hero = () => {
                 <span className="relative z-10 flex items-center justify-center gap-2">
                   <Download />
                   <AnimatedBorderButton className="w-5 h-5" />
+                
                   Download CV
                 </span>
               </button>
@@ -102,8 +110,8 @@ export const Hero = () => {
             <div className="flex items-center gap-4 animate-fade-in animation-delay-400">
               <span className="text-sm text-muted-foreground">Follow :</span>
               {[
-                { icon: Github, href: "#" },
-                { icon: Linkedin, href: "#" },
+                { icon: Github, href: "https://github.com/rameshpaswan444" },
+                { icon: Linkedin, href: "https://www.linkedin.com/in/er-ramesh-paswan-a8b121197/" },
               ].map((social, idx) => (
                 <a
                   key={idx}
@@ -137,7 +145,7 @@ export const Hero = () => {
                 </div>
                 {/* stats badge */}
                 <div className="absolute -top-4 -left-4 glass-rounded-xl px-4 py-3 animate-float animation-delay-500">
-                  <div className="text-2xl font-bold text-primary">1+</div>
+                  <div className="text-2xl font-bold text-primary">2+</div>
                   <div className="text-xs text-muted-foreground">
                     Years Exp.
                   </div>

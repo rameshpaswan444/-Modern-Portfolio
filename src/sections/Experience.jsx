@@ -1,18 +1,26 @@
 const experiences = [
     {
-        period: "2024 - 2025",
-        role: "Junior Backend Engineer",
-        company: "Treeleaf Technologies",
-        description: "Developed Enterprise springBoot applications",
-        tecnologies: ["Core Java", "SpringBoot", "MySQL"],
+        period: "Feb 2025 - May 2026",
+        role: "Junior Java Developer",
+        company: "Cyber Inquest Pvt. Ltd.",
+        description: "Built and maintained Spring Boot backend services, designing RESTful endpoints consumed by multiple client applications.",
+        tecnologies: ["Core Java", "SpringBoot","Spring MVC","Hibernate", "JPA", "JWT", "JDBC","Microservices","Spring Security","Git","GitHub", "MySQL"],
         current: false,
     },
     {
-        period: "2023",
-        role: "Frontend Engineer",
-        comapany: "Cyber Inquest Private Limited",
-        description: "Worked with Frontend parts",
+        period: "March 2024 - Dec 2024",
+        role: "Internship & Trainee",
+        company: "Treeleaf Technologies",
+        description: " Built backend features using Spring Framework and Spring Boot as part of production and training projects. Applied knowledge of Spring MVC, Spring Security, and Hibernate to develop RESTful APIs and implement authentication and authorization mechanisms.",
         tecnologies: ["React", "HTML", "CSS", "JS"],
+        current: false
+    },
+    {
+        period: "2024",
+        role: "Training & Internship",
+        company: "Broadway Infosys",
+        description: "  Applied core OOP principles (inheritance, encapsulation, polymorphism, abstraction) to build modular, reusable service-layer components. Developed RESTful APIs using Spring Boot, leveraging Spring MVC for request handling and Hibernate for database interactions.",
+        tecnologies: ["Core Java", "Advance Java", "Spring Boot", "Spring MVC", "Hibernate", "JPA", "JWT", "JDBC", "Microservices", "Spring Security", "Git", "GitHub", "MySQL"],
         current: false
     }
 ]
