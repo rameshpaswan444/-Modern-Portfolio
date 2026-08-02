@@ -3,6 +3,28 @@ import { ArrowUpRight, Github } from "lucide-react";
 
 export const projects = [
   {
+    title: "Human Resource Management System",
+    description:
+      "A full-stack Human Resource Management System built with Spring Boot, React, JWT Authentication, MySQL, and Tailwind CSS.",
+
+    image: "/images/Human Resource.png",
+
+    tags: [
+      "Java",
+      "Spring Boot",
+      "Spring Security",
+      "Hibernate",
+      "JWT",
+      "MySQL",
+      "React",
+      "Tailwind CSS",
+    ],
+
+    live: "https://github.com/rameshpaswan444/buddha-hr-management-system",
+
+    github: "https://github.com/rameshpaswan444/buddha-hr-management-system",
+  },
+  {
     title: "Student ERP System",
     description:
       "A secure ERP backend built with Spring Boot featuring JWT authentication, role-based access control, student/teacher management, attendance, marks, GPA calculation, PDF transcript generation, and email notifications.",
