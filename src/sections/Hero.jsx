@@ -79,7 +79,7 @@ export const Hero = () => {
                 Contact Me <ArrowRight className="w-5 h-5"  />
               </Button>
 
-              <button onClick={()=>window.open("/resume/Ramesh_resume11.pdf", "_blank")}  className="relative bg-transparent border border-border text-foreground hover:border-primary/50 transition-all duration-1000 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed group px-8 py-4 text-lg font-medium rounded-full overflow-visible animated-border">
+              <button onClick={()=>window.open("/resume/Ramesh-resume400.pdf", "_blank")}  className="relative bg-transparent border border-border text-foreground hover:border-primary/50 transition-all duration-1000 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed group px-8 py-4 text-lg font-medium rounded-full overflow-visible animated-border">
                 {/* animated button */}
                 <svg
                   className="absolute left-0 top-0 w-full h-full pointer-events-none"
@@ -130,7 +130,7 @@ export const Hero = () => {
               <div className="absolute inset-0 rounded-3xl bg-linear-to-br from-primary/30 via-transparent to-primary/10 blur-2xl animate-pulse" />
               <div className="relative glass rounded-3xl glow-border">
                 <img
-                  src="/profile.jpg"
+                  src="/Ramesh-img.png"
                   alt="Ramesh Paswan"
                   className="w-full aspect-4/5 object-cover rounded-2xl"
                 />
@@ -145,8 +145,8 @@ export const Hero = () => {
                 </div>
                 {/* stats badge */}
                 <div className="absolute -top-4 -left-4 glass-rounded-xl px-4 py-3 animate-float animation-delay-500">
-                  <div className="text-2xl font-bold text-primary">2+</div>
-                  <div className="text-xs text-muted-foreground">
+                  <div className="text-2xl font-bold text-green-500">2+</div>
+                  <div className="text-xs text-muted-green">
                     Years Exp.
                   </div>
                 </div>
